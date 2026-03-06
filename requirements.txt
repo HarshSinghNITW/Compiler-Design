@@ -1,0 +1,9 @@
+# Compiler Error Explanation Using NLP - Project 71
+# GCC diagnostics -> Human-readable via trained transformer
+
+torch>=2.0.0
+transformers>=4.30.0
+datasets>=2.14.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+tqdm>=4.65.0
